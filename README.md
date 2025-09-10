@@ -7,6 +7,7 @@ This repo contains classic deep RL algorithms implemented without libraries in *
 Algorithms include Q-Learning, SARSA, REINFORCE, A2C, DDPG, TD3, SAC, and more.
 
 Built with a control and robotics mindset, ready to run on real systems like the QUANSER Qube-Servo. (Implementations can be found as .slx)
+
 ![A2C_Simple_Pendulum](A2C_Simple_Pendulum.png)
 ---
 
